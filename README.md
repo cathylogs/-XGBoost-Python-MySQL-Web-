@@ -7,8 +7,7 @@
 对正在选题或者已经定题、想找一套能落地能演示的项目参考的同学来说，它比较值得拆开看的地方在于：不靠伪造时间轴、不靠写死的展示数据，也没有把单一模型的结果包装成万能结论。下面把数据、功能、算法、代码和实验结果一次讲清楚。
 
 ✅ 完整演示视频
-
-<iframe src="//player.bilibili.com/player.html?isOutside=true&aid=117868465291577&bvid=BV1ha2KzBESE&cid=44882985419&p=1" scrolling="no" border="0" frameborder="no" framespacing="0" allowfullscreen="true"></iframe>
+https://www.bilibili.com/video/BV1ha2KzBESE/
 
 项目的完整工程文件、源码及配套资料，可以查看公众号『AI算法小哆啦』的博主名片获取。
 
@@ -232,8 +231,9 @@ for name in ('random_forest', 'xgboost'):
 整套资料包含 Python 工程源码、MySQL 建表与全量数据脚本、双模型训练代码与模型文件、5 张训练结果图、页面演示录屏与 GIF 动图，以及图文版运行说明。导入数据库、安装依赖、按说明启动后，就能在本地复现页面上的全部图表与预测结果。
 
 项目的完整工程文件、源码及配套资料，可以查看公众号『AI算法小哆啦』的博主名片获取。后续如果想把它改成自己的课题，比如更换数据集、增加特征、换成其他回归算法，也可以在现有业务链路上逐段替换，不必从零搭框架。
+<img width="860" height="860" alt="AI算法小哆啦-微信公众号二维码" src="https://github.com/user-attachments/assets/800dc58e-8e85-47b8-806e-ba6f2a0b0942" />
 
-【公众号名片插入位置】
+
 
 ## 11. 总结与可扩展方向
 
